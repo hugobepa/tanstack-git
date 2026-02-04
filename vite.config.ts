@@ -15,14 +15,7 @@ const config = defineConfig({
     },
   },
   plugins: [
-    devtools({
-      eventBusConfig: {
-        // Use a non-conflicting port for the TanStack Devtools event bus
-        port: 42070,
-        debug: false,
-        enabled: true,
-      },
-    }),
+    devtools(),
     nitro(),
     cloudflare({ viteEnvironment: { name: 'ssr' } }),
     // this is the plugin that enables path aliases
